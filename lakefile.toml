@@ -1,0 +1,6 @@
+name = "doubao-nobel-combatants-for-peace-israel-palestine-peace-skill"
+version = "0.1.0"
+defaultTargets = ["NobelDaily"]
+
+[[lean_lib]]
+name = "NobelDaily"
